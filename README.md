@@ -79,7 +79,7 @@ O **GM Toolbox**, da **GM Studio**, reúne ferramentas para preparar um PC depoi
 ### ISOs e pendrives de instalação
 
 - **Windows oficial** — Baixe a ISO do Windows 11 em português do Brasil diretamente da Microsoft. Escolha x64 ou Arm64 conforme o computador que receberá o sistema.
-- **Ghost Spectre e Atom OS** — Compare as edições disponíveis nos catálogos assinados. O GM Toolbox baixa e reúne as partes, confere o SHA-256 de cada uma e verifica a imagem final. Essas edições são modificações de terceiros e podem alterar recursos e proteções do Windows.
+- **Ghost Spectre** — Compare as edições disponíveis no catálogo assinado. O GM Toolbox baixa e reúne as partes, confere o SHA-256 de cada uma e verifica a imagem final. Essas edições são modificações de terceiros e podem alterar recursos e proteções do Windows.
 - **Pendrive bootável** — Selecione uma ISO local e prepare o pendrive com Ventoy em GPT ou MBR. Depois, adicione outras imagens a um pendrive Ventoy compatível.
 
 > [!WARNING]
