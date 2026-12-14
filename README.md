@@ -87,7 +87,7 @@ O **GM Toolbox**, da **GM Studio**, reúne ferramentas para preparar um PC depoi
 
 ## 📸 Telas do GM Toolbox
 
-Clique em uma das dez capturas reais para ver a tela em tamanho original.
+Clique em uma das dez capturas para ampliar. As imagens mostram uma versão anterior. Na versão atual, o menu de sistemas reúne Windows oficial, Ghost Spectre e Pendrive bootável.
 
 <table>
   <tr>
