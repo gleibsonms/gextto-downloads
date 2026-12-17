@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="docs/img/banner.png" alt="GM Toolbox — Seu Windows, em um só lugar. Aplicativo gratuito da GM Studio para Windows 10 e 11 x64, em português do Brasil." width="100%">
+  <img src="docs/img/banner.png" alt="GM Toolbox — Seu Windows, do seu jeito. Aplicativo gratuito da GM Studio para Windows 10 e 11 x64, em português do Brasil." width="100%">
 </p>
 
 <p align="center">
